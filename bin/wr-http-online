@@ -1,0 +1,6 @@
+#!/usr/bin/env zsh
+export PATH="/usr/local/Cellar/ruby/3.3.0/bin:$PATH"
+
+cd ~/Development/webremote
+
+bundle exec rackup

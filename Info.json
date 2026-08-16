@@ -1,0 +1,22 @@
+{
+  "name": "WebRemote Auto-Start-Stop for IINA",
+  "identifier": "net.maxbits.webremoteiina",
+  "version": "0.1.0",
+  "description": "Automatically start and stop WebRemote with IINA",
+  "author": {
+    "name": "Maximilian Götz",
+    "email": "contact@maxbits.net",
+    "url": "https://goetz.pro"
+  },
+  "entry": "src/index.js",
+  "permissions": [
+    "show-osd",
+    "show-alert",
+    "video-overlay",
+    "network-request",
+    "file-system"
+  ],
+  "allowedDomains": ["*"],
+  "preferencesPage": "pref.html",
+  "preferenceDefaults": {}
+}
